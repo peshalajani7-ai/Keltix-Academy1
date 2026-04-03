@@ -164,7 +164,7 @@ const Contact = () => {
     const name = formData.get('userName');
     const email = formData.get('userEmail');
     const message = `Hello KeltiX Academy! 🚀%0A%0AI want to claim my 30% Discount.%0A%0A👤 *Name:* ${name}%0A📧 *Email:* ${email}%0A%0APlease send me the registration details!`;
-    window.open(`https://wa.me/94741302643?text=${message}`, '_blank');
+    window.open(`https://wa.me/+94740996500?text=${message}`, '_blank');
   };
 
   return (
@@ -174,7 +174,7 @@ const Contact = () => {
           <div className="relative z-10 max-w-xl text-center md:text-left">
             <h2 className="text-5xl md:text-7xl font-black text-white mb-8 tracking-tighter">Claim Your Spot Today!</h2>
             <p className="text-white/80 text-xl mb-12 font-medium">පළමු සිසුන් කණ්ඩායම සඳහා හිමිවන 30% සුවිශේෂී වට්ටම ලබා ගැනීමට දැන්ම ඔබෙ නම ඇතුළත් කරන්න.</p>
-            <div className="text-white text-3xl font-black">074 130 2643</div>
+            <div className="text-white text-3xl font-black">074 0996500</div>
           </div>
           <div className="relative z-10 bg-black/30 backdrop-blur-2xl border border-white/20 p-10 rounded-[3rem] w-full max-w-md shadow-inner">
             <form onSubmit={handleRegistration} className="space-y-5">
